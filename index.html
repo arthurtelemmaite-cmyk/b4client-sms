@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B4Client — SMS-рассылки для бизнеса</title>
+<style>
+  :root {
+    --primary: #0d6e6e;
+    --primary-dark: #0a5555;
+    --accent: #14b8a6;
+    --text: #1e293b;
+    --muted: #64748b;
+    --bg: #f8fafc;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  header { background: white; border-bottom: 1px solid #e2e8f0; padding: 16px 0; position: sticky; top: 0; z-index: 100; }
+  .header-inner { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+  .logo span { font-size: 0.85rem; color: var(--muted); display: block; font-weight: 400; }
+  nav a { margin-left: 24px; text-decoration: none; color: var(--text); font-weight: 500; }
+  .btn { display: inline-block; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: 0.2s; }
+  .btn-primary { background: var(--primary); color: white; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-outline { border: 2px solid var(--primary); color: var(--primary); background: white; }
+  .hero { padding: 80px 0 60px; background: linear-gradient(180deg, #f0fdfa 0%, white 100%); }
+  .hero h1 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 16px; color: #0f172a; }
+  .hero p { font-size: 1.15rem; color: var(--muted); max-width: 560px; margin-bottom: 28px; }
+  .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 60px 0; }
+  .card { background: var(--card); padding: 28px; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+  .card h3 { margin-bottom: 8px; }
+  .section { padding: 80px 0; }
+  .section h2 { font-size: 2.2rem; text-align: center; margin-bottom: 48px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; text-align: center; }
+  .step-num { width: 48px; height: 48px; background: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-weight: 700; }
+  .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .price-card { background: white; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; text-align: center; }
+  .price-card.popular { border-color: var(--primary); border-width: 2px; position: relative; }
+  .price-card.popular::before { content: "Популярный выбор"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; font-size: 0.75rem; padding: 4px 12px; border-radius: 20px; }
+  .price { font-size: 2rem; font-weight: 700; color: var(--primary); margin: 12px 0; }
+  footer { background: #f1f5f9; padding: 48px 0; margin-top: 60px; font-size: 0.95rem; color: var(--muted); }
+  .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; }
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <div class="logo">B4 Client<span>b4client.ru</span></div>
+    <nav>
+      <a href="#uslugi">Услуги</a>
+      <a href="#kak">Как это работает</a>
+      <a href="#tarify">Тарифы</a>
+      <a href="#kontakty">Контакты</a>
+    </nav>
+    <a href="#" class="btn btn-outline">Войти в кабинет</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>SMS-рассылки<br>для бизнеса</h1>
+    <p>Надёжный технический канал для информационных и рекламных SMS. Личный кабинет, отчёты, соблюдение требований законодательства.</p>
+    <div class="hero-buttons">
+      <a href="#kontakty" class="btn btn-primary">Подключить</a>
+      <a href="#" class="btn btn-outline">Демо личного кабинета</a>
+    </div>
+  </div>
+</section>
+
+<section id="uslugi" class="section" style="padding-top: 20px;">
+  <div class="container">
+    <div class="cards">
+      <div class="card">
+        <h3>Личный кабинет</h3>
+        <p>Удобный интерфейс для создания рассылок, управления контактами, анализа статистики и отчётов в реальном времени.</p>
+      </div>
+      <div class="card">
+        <h3>Соответствие ФЗ «О рекламе»</h3>
+        <p>Полное соблюдение требований законодательства. Согласие на рекламу, реестр операторов, отчётность и прозрачность всех рассылок.</p>
+      </div>
+      <div class="card">
+        <h3>Доставка на все операторы</h3>
+        <p>Надёжная доставка SMS абонентам всех российских операторов связи. Высокая скорость и стабильность соединений.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kak" class="section" style="background: white;">
+  <div class="container">
+    <h2>Как это работает</h2>
+    <div class="steps">
+      <div>
+        <div class="step-num">1</div>
+        <h3>Регистрация и договор</h3>
+        <p>Создайте аккаунт. Мы подготовим и подпишем договор на SMS-рассылки.</p>
+      </div>
+      <div>
+        <div class="step-num">2</div>
+        <h3>Пополнение лицевого счёта</h3>
+        <p>Пополните баланс удобным способом. Средства зачисляются без скрытых комиссий.</p>
+      </div>
+      <div>
+        <div class="step-num">3</div>
+        <h3>Формирование базы и текста</h3>
+        <p>Загрузите базу получателей и создайте текст сообщения.</p>
+      </div>
+      <div>
+        <div class="step-num">4</div>
+        <h3>Отправка через систему</h3>
+        <p>Запустите рассылку. Высокая доставляемость и детальная статистика.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tarify" class="section">
+  <div class="container">
+    <h2>Тарифы и цены</h2>
+    <p style="text-align:center; color:var(--muted); margin-bottom: 40px;">Прозрачные цены за SMS. Чем больше объём — тем ниже стоимость.<br>Без абонентской платы и скрытых платежей.</p>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Стартовый</h3>
+        <div class="price">от 1,90 ₽</div>
+        <p>за SMS</p>
+        <ul style="text-align:left; margin:16px 0; list-style:none;">
+          <li>✓ До 10 000 SMS/мес</li>
+          <li>✓ Базовая статистика</li>
+          <li>✓ Поддержка по email</li>
+        </ul>
+        <a href="#kontakty" class="btn btn-outline" style="width:100%;">Выбрать тариф</a>
+      </div>
+      <div class="price-card">
+        <h3>Базовый</h3>
+        <div class="price">от 1,50 ₽</div>
+        <p>за SMS</p>
+        <ul style="text-align:left; margin:16px 0; list-style:none;">
+          <li>✓ До 100 000 SMS/мес</li>
+          <li>✓ Расширенная статистика</li>
+          <li>✓ Поддержка по email и телефону</li>
+        </ul>
+        <a href="#kontakty" class="btn btn-outline" style="width:100%;">Выбрать тариф</a>
+      </div>
+      <div class="price-card popular">
+        <h3>Профессиональный</h3>
+        <div class="price">от 1,10 ₽</div>
+        <p>за SMS</p>
+        <ul style="text-align:left; margin:16px 0; list-style:none;">
+          <li>✓ От 100 000 SMS/мес</li>
+          <li>✓ Полная статистика и отчёты</li>
+          <li>✓ Приоритетная поддержка</li>
+        </ul>
+        <a href="#kontakty" class="btn btn-primary" style="width:100%;">Выбрать тариф</a>
+      </div>
+      <div class="price-card">
+        <h3>Корпоративный</h3>
+        <div class="price">Индивидуально</div>
+        <p>расчёт стоимости</p>
+        <p style="margin:16px 0;">Персональный менеджер, SLA, интеграции и особые условия.</p>
+        <a href="#kontakty" class="btn btn-outline" style="width:100%;">Связаться с нами</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="kontakty">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">B4 Client</div>
+        <p>Технологии коммуникаций для вашего бизнеса.</p>
+      </div>
+      <div>
+        <p><strong>Контакты</strong></p>
+        <p>Email: Ivanova.IV.IP@yandex.ru</p>
+        <p>Адрес: г. Одинцово, ул. Кутузовская, д.3, кв.55</p>
+      </div>
+      <div>
+        <p><strong>Реквизиты</strong></p>
+        <p>ИП Иванова Ирина Владимировна</p>
+        <p>ИНН 591901269602</p>
+        <p>ОГРНИП 323508100667592</p>
+      </div>
+    </div>
+    <p style="margin-top: 32px; text-align: center; font-size: 0.85rem;">Все SMS отправляются через защищённые каналы. Мы соблюдаем требования законодательства РФ.</p>
+  </div>
+</footer>
+
+</body>
+</html>
